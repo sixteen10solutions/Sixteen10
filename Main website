@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About - Sixteen10 Tech Solutions</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="logo.png" alt="Sixteen10 Tech Solutions" height="100" />
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Empowering India's Digital Growth</h1>
+      <p>
+        Sixteen10 Tech Solutions is a forward-thinking technology company dedicated to driving digital transformation across India. Headquartered in a vibrant tech ecosystem, we specialize in building secure, scalable, and easy-to-integrate API solutions for payments, onboarding, banking, and more.
+      </p>
+      <p>
+        With a focus on simplicity and scale, we help Indian businesses—from early-stage startups to large enterprises—streamline operations, improve customer experience, and accelerate go-to-market journeys. Our platform supports UPI, cards, bank transfers, and identity verification systems trusted by regulators and banks alike.
+      </p>
+      <p>
+        What sets us apart is our commitment to Indian businesses. We understand the unique challenges of operating in India's regulatory and infrastructure landscape. That’s why we design with Bharat in mind—supporting regional languages, mobile-first experiences, and high-volume, low-latency performance.
+      </p>
+      <p>
+        Our team includes engineers, designers, and domain experts with deep fintech experience. Together, we partner with clients not just as service providers, but as growth allies—working hand-in-hand to help them thrive in a fast-moving digital economy.
+      </p>
+      <p>
+        Whether you're building a lending platform, an e-commerce marketplace, or a neobank, Sixteen10 is here to power your infrastructure with confidence and clarity.
+      </p>
+    </div>
+    <div class="hero-image">
+      <img src="https://source.unsplash.com/500x300/?india,startup" alt="About Team" />
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Sixteen10 Tech Solutions. All rights reserved. | <a href="mailto:sixteen10solutions@gmail.com">sixteen10solutions@gmail.com</a></p>
+  </footer>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Blog - Sixteen10 Tech Solutions</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="logo.png" alt="Sixteen10 Tech Solutions" height="100" />
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="blog.html" class="active">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="blog">
+    <h2>Latest Insights & Articles</h2>
+    <p>Stay updated with the latest in Indian fintech, payments innovation, compliance, and startup growth.</p>
+
+    <div class="blog-cards">
+      <div class="blog-card">
+        <h4>Top 5 Payment Gateways in India (2025)</h4>
+        <p>A comparison of India’s leading PGs – Razorpay, Cashfree, PayU, and others. Know which suits your scale and product model.</p>
+      </div>
+      <div class="blog-card">
+        <h4>How to Choose the Right Payment Partner</h4>
+        <p>Speed, pricing, customer support, or settlement flexibility? Here’s what Indian founders should consider before integrating a PG.</p>
+      </div>
+      <div class="blog-card">
+        <h4>Startup Toolkit: From KYC to Payouts</h4>
+        <p>Are you a fintech or marketplace? Discover APIs and workflows that simplify KYC, onboarding, and payouts in India.</p>
+      </div>
+      <div class="blog-card">
+        <h4>Developer’s Guide: Integrating UPI in 30 Minutes</h4>
+        <p>A quick walkthrough for devs to integrate UPI payments securely using our simple RESTful APIs.</p>
+      </div>
+      <div class="blog-card">
+        <h4>RBI Guidelines Every Fintech Should Know</h4>
+        <p>A summary of key regulatory updates including KYC, PPI licenses, and digital lending norms.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <h3>Got a Topic in Mind?</h3>
+    <p>We love writing what matters. Tell us what you'd like us to cover next in Indian tech and finance!</p>
+    <button onclick="window.location.href='contact.html'">Contact Us</button>
+  </section>
+
+  <footer>
+    <p>© 2025 Sixteen10 Tech Solutions. All rights reserved. | <a href="mailto:sixteen10solutions@gmail.com">sixteen10solutions@gmail.com</a></p>
+  </footer>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact Us - Sixteen10 Tech Solutions</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="logo.png" alt="Sixteen10 Tech Solutions Logo" />
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="contact-section">
+    <h1>Get in Touch</h1>
+    <p>Have a project in mind or want to learn more about our services? Reach out to us.</p>
+
+    <div class="contact-container">
+      <form class="contact-form" action="#" method="POST">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required placeholder="Your Name" />
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required placeholder="Your Email" />
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required placeholder="Your Message"></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+
+      <div class="contact-info">
+        <h2>Contact Information</h2>
+        <p><strong>Email:</strong><br>
+          <a href="mailto:sixteen10solutions@gmail.com">sixteen10solutions@gmail.com</a></p>
+        <p><strong>Contact Number:</strong><br>
+          +919999510557</p>
+        <p><strong>Working Hours:</strong><br>
+          Mon–Fri: 10:00 AM – 6:00 PM</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Sixteen10 Tech Solutions. All rights reserved.</p>
+  </footer>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sixteen10 Tech Solutions</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="logo.png" alt="Sixteen10 Tech Solutions" height="100" />
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Powering Payments for India's Digital Economy</h1>
+      <p>We build smart, secure, and scalable API solutions to help Indian startups, fintechs, and enterprises grow faster and serve better.</p>
+      <button onclick="window.location.href='services.html'">Explore Our Solutions</button>
+    </div>
+    <div class="hero-image">
+      <img src="hero.jpg" alt="Indian Professionals Smiling" />
+    </div>
+  </section>
+
+  <section class="services">
+    <h2>Our Core Offerings</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Payment Gateway Integration</h3>
+        <p>Seamlessly accept payments through UPI, cards, and net banking via one simple API stack.</p>
+      </div>
+      <div class="card">
+        <h3>Smart Onboarding</h3>
+        <p>Fast, compliant KYC and onboarding services tailored for Indian merchants and fintechs.</p>
+      </div>
+      <div class="card">
+        <h3>Banking APIs</h3>
+        <p>Automate payouts, reconcile collections, and build custom financial flows via secure APIs.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="solutions">
+    <h2>Why Sixteen10?</h2>
+    <p>We combine local insights with strong engineering to build reliable fintech infrastructure. Whether you're launching your MVP or scaling to millions of users, our platform grows with you.</p>
+  </section>
+
+  <section class="blog">
+    <h2>Insights & Articles</h2>
+    <div class="blog-cards">
+      <div class="blog-card">
+        <img src="https://source.unsplash.com/400x250/?india,finance" alt="Blog 1">
+        <h4>Top 5 Payment Gateway Companies in India</h4>
+        <p>Explore key players in the Indian payments space — and how they compare on pricing, support & reliability.</p>
+      </div>
+      <div class="blog-card">
+        <img src="https://source.unsplash.com/400x250/?technology,team" alt="Blog 2">
+        <h4>Choosing the Right Gateway for Your Business</h4>
+        <p>From security to speed — here’s what to look for before picking your payments partner.</p>
+      </div>
+      <div class="blog-card">
+        <img src="https://source.unsplash.com/400x250/?news,banking" alt="Blog 3">
+        <h4>Fintech News: June 2025</h4>
+        <p>Get updated with the latest trends, RBI changes, and tech in the payments and banking ecosystem.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <h3>Let’s Simplify Your Payment Journey</h3>
+    <p>Have a product idea or integration need? We’ll guide you every step of the way.</p>
+    <button onclick="window.location.href='contact.html'">Talk to Us</button>
+  </section>
+
+  <footer>
+    <p>© 2025 Sixteen10 Tech Solutions. All rights reserved. | <a href="mailto:sixteen10solutions@gmail.com">sixteen10solutions@gmail.com</a></p>
+  </footer>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Services - Sixteen10 Tech Solutions</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="logo.png" alt="Sixteen10 Tech Solutions" height="100" />
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html" class="active">Services</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="services">
+    <h2>Our Services</h2>
+    <p>Sixteen10 Tech Solutions provides modular, secure, and scalable financial technology services tailored for the Indian ecosystem. From fintech startups to enterprises, we help clients innovate and grow faster with our developer-first approach.</p>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Payment Gateway Integration</h3>
+        <p>Accept UPI, credit/debit cards, net banking, and wallets with a single, unified API that’s easy to implement and maintain.</p>
+      </div>
+      <div class="card">
+        <h3>Merchant KYC & Onboarding</h3>
+        <p>Automate and accelerate customer onboarding with real-time Aadhaar, PAN, GSTIN, and bank verification flows.</p>
+      </div>
+      <div class="card">
+        <h3>Banking APIs</h3>
+        <p>Offer direct payouts, virtual accounts, auto-reconciliation, and more. Build your own neobank with enterprise-grade security.</p>
+      </div>
+      <div class="card">
+        <h3>Subscription Billing</h3>
+        <p>Manage recurring payments, smart invoicing, and subscription cycles—integrated into your product with minimal code.</p>
+      </div>
+      <div class="card">
+        <h3>Custom API Solutions</h3>
+        <p>Need something tailored? From NBFC integrations to tax reporting automation, we build APIs to suit your exact needs.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <h3>Let’s Build Together</h3>
+    <p>Whether you need to scale a fintech product or simplify operations, we’re here to deliver secure, fast, and cost-effective solutions.</p>
+    <button onclick="window.location.href='contact.html'">Get in Touch</button>
+  </section>
+
+  <footer>
+    <p>© 2025 Sixteen10 Tech Solutions. All rights reserved. | <a href="mailto:sixteen10solutions@gmail.com">sixteen10solutions@gmail.com</a></p>
+  </footer>
+</body>
+</html>
+
+/* Reset & Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #fff;
+  color: #222;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #004085;
+  padding: 1rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+.logo img {
+  height: 100px;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+}
+nav a:hover,
+nav a.active {
+  text-decoration: underline;
+}
+
+/* Main Layout Sections */
+section, main {
+  padding: 4rem 2rem;
+}
+
+/* Hero (Home) */
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  background: #e8f1ff;
+  gap: 2rem;
+}
+.hero-text {
+  max-width: 600px;
+}
+.hero-text h1 {
+  font-size: 2.5rem;
+  color: #004085;
+}
+.hero-text p {
+  margin: 1rem 0;
+}
+.hero-text button {
+  padding: 0.8rem 1.5rem;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.hero-text button:hover {
+  background: #0056b3;
+}
+.hero-image img {
+  max-width: 500px;
+  border-radius: 12px;
+}
+
+/* About/Services/Blog Titles */
+section h2, main h1 {
+  color: #004085;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+section p {
+  max-width: 800px;
+  margin: 0 auto 2rem;
+  color: #333;
+  font-size: 1.1rem;
+}
+
+/* Cards Layout */
+.cards, .blog-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+}
+.card, .blog-card {
+  background: #fff;
+  border-radius: 8px;
+  padding: 2rem;
+  width: 280px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+}
+.card h3, .blog-card h4 {
+  color: #007bff;
+  margin-bottom: 1rem;
+}
+.blog-card p {
+  font-size: 0.95rem;
+  color: #444;
+}
+
+/* Contact Page */
+.contact-section {
+  background: #f0f7ff;
+  text-align: center;
+}
+.contact-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3rem;
+  justify-content: center;
+  margin-top: 2rem;
+}
+.contact-form {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  max-width: 500px;
+  flex: 1;
+}
+.contact-form label {
+  display: block;
+  margin: 1rem 0 0.5rem;
+  font-weight: 600;
+}
+.contact-form input, .contact-form textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+.contact-form button {
+  margin-top: 1.5rem;
+  background: #007bff;
+  color: white;
+  padding: 0.8rem 1.5rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.contact-form button:hover {
+  background: #0056b3;
+}
+.contact-info {
+  flex: 1;
+  max-width: 300px;
+  text-align: left;
+}
+.contact-info h2 {
+  margin-bottom: 1rem;
+}
+.contact-info p, .contact-info a {
+  color: #222;
+  margin-bottom: 1rem;
+  line-height: 1.5;
+  text-decoration: none;
+}
+
+/* Footer */
+footer {
+  background: #222;
+  color: #ccc;
+  text-align: center;
+  padding: 2rem 1rem;
+  font-size: 0.9rem;
+}
+footer a {
+  color: #66b2ff;
+  text-decoration: none;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .hero, .contact-container {
+    flex-direction: column;
+    align-items: center;
+  }
+  nav ul {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
